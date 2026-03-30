@@ -1,0 +1,12 @@
+{
+  "kernel": "matmul_compare",
+  "matrix_size": 256,
+  "tile_size": 16,
+  "naive_time_ms": 3.285747,
+  "naive_gflops": 10.212118,
+  "naive_c0": 256.0,
+  "tiled_time_ms": 1.199224,
+  "tiled_gflops": 27.980109,
+  "tiled_c0": 256.0,
+  "speedup": 2.739893
+}

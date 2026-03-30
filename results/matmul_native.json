@@ -1,0 +1,11 @@
+{
+  "kernel": "matmul_native",
+  "metric": "GFLOPS",
+  "N": 256,
+  "time_ms": 3.217370,
+  "performance": 10.429148,
+  "flops": 33554432,
+  "bytes_moved": 134479872,
+  "arithmetic_intensity": 0.249513,
+  "c0": 256.0
+}

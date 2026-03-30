@@ -1,0 +1,10 @@
+{
+  "kernel": "vector_add",
+  "metric": "GB/s",
+  "N": 1048576,
+  "time_ms": 0.899114,
+  "performance": 13.994790,
+  "flops": 1048576,
+  "bytes_moved": 12582912,
+  "arithmetic_intensity": 0.083333
+}

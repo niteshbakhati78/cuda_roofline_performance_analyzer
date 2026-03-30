@@ -1,0 +1,12 @@
+{
+  "kernel": "matmul_tiled",
+  "metric": "GFLOPS",
+  "N": 256,
+  "tile_size": 16,
+  "time_ms": 1.796728,
+  "performance": 18.675298,
+  "flops": 33554432,
+  "bytes_moved": 8650752,
+  "arithmetic_intensity": 3.878788,
+  "c0": 256.0
+}

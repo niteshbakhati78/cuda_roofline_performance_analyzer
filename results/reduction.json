@@ -1,0 +1,12 @@
+{
+  "kernel": "reduction",
+  "metric": "GB/s",
+  "N": 1048576,
+  "blocks": 4096,
+  "time_ms": 2.335513,
+  "performance": 1.802897,
+  "flops": 1048575,
+  "bytes_moved": 4210688,
+  "arithmetic_intensity": 0.249027,
+  "final_sum": 1048576.0
+}

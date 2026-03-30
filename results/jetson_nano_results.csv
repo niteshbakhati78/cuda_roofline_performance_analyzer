@@ -1,0 +1,5 @@
+kernel,metric,time_ms,performance,flops,bytes_moved,arithmetic_intensity,speedup,bound,platform
+vector_add,GB/s,0.899114,13.99479,1048576,12582912,0.083333,,memory-bound,jetson_nano
+reduction,GB/s,2.335513,1.802897,1048575,4210688,0.249027,,memory/sync-bound,jetson_nano
+matmul_naive,GFLOPS,3.285747,10.212118,33554432.0,134479872.0,0.24951267056530213,,memory-bound / under-optimized,jetson_nano
+matmul_tiled,GFLOPS,1.796728,18.675298,33554432,8650752,3.878788,2.739893,closer-to-compute-bound,jetson_nano
