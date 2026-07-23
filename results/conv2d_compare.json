@@ -1,0 +1,48 @@
+{
+  "kernel": "conv2d_compare",
+  "input_h": 512,
+  "input_w": 512,
+  "tile_size": 16,
+  "num_runs": 100,
+  "results": [
+    {
+      "kernel_size": 3,
+      "naive_time_ms": 1.204891,
+      "tiled_time_ms": 0.804535,
+      "speedup": 1.497623,
+      "naive_gflops": 3.885662,
+      "tiled_gflops": 5.819259,
+      "flops": 4681800,
+      "naive_bytes": 10404000,
+      "tiled_bytes": 2089012,
+      "naive_ai": 0.450000,
+      "tiled_ai": 2.241155
+    },
+    {
+      "kernel_size": 5,
+      "naive_time_ms": 1.395713,
+      "tiled_time_ms": 1.280808,
+      "speedup": 1.089713,
+      "naive_gflops": 9.244878,
+      "tiled_gflops": 10.074267,
+      "flops": 12903200,
+      "naive_bytes": 26838656,
+      "tiled_bytes": 2080932,
+      "naive_ai": 0.480769,
+      "tiled_ai": 6.200683
+    },
+    {
+      "kernel_size": 7,
+      "naive_time_ms": 2.368851,
+      "tiled_time_ms": 1.990211,
+      "speedup": 1.190251,
+      "naive_gflops": 10.592278,
+      "tiled_gflops": 12.607468,
+      "flops": 25091528,
+      "naive_bytes": 51207200,
+      "tiled_bytes": 2072916,
+      "naive_ai": 0.490000,
+      "tiled_ai": 12.104460
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 kernel,metric,time_ms,performance,flops,bytes_moved,arithmetic_intensity,speedup,bound,platform
-vector_add,GB/s,0.899114,13.99479,1048576,12582912,0.083333,,memory-bound,jetson_nano
-reduction,GB/s,2.335513,1.802897,1048575,4210688,0.249027,,memory/sync-bound,jetson_nano
+vector_add,GFLOPS,0.899114,1.1662325355850316,1048576,12582912,0.083333,,memory-bound,jetson_nano
+reduction,GFLOPS,2.335513,0.448969883704351,1048575,4210688,0.249027,,memory/sync-bound,jetson_nano
 matmul_naive,GFLOPS,3.285747,10.212118,33554432.0,134479872.0,0.24951267056530213,,memory-bound / under-optimized,jetson_nano
 matmul_tiled,GFLOPS,1.796728,18.675298,33554432,8650752,3.878788,2.739893,closer-to-compute-bound,jetson_nano
+conv2d_naive_k3,GFLOPS,1.204891,3.885662,4681800,10404000,0.45,,memory-bound,jetson_nano
+conv2d_tiled_k3,GFLOPS,0.804535,5.819259,4681800,2089012,2.241155,1.497623,memory-bound,jetson_nano
+conv2d_naive_k5,GFLOPS,1.395713,9.244878,12903200,26838656,0.480769,,memory-bound,jetson_nano
+conv2d_tiled_k5,GFLOPS,1.280808,10.074267,12903200,2080932,6.200683,1.089713,memory-bound,jetson_nano
+conv2d_naive_k7,GFLOPS,2.368851,10.592278,25091528,51207200,0.49,,memory-bound,jetson_nano
+conv2d_tiled_k7,GFLOPS,1.990211,12.607468,25091528,2072916,12.10446,1.190251,memory-bound,jetson_nano
